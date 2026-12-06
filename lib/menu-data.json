@@ -1,0 +1,2449 @@
+[
+ {
+  "id": 13595,
+  "cat": 31,
+  "slug": "1-chicken-pieces",
+  "ar": "1 قطع فراخ",
+  "en": "1 Chicken pieces",
+  "price": 150,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc68f3dc144.webp",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Orginal",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13594,
+  "cat": 31,
+  "slug": "cheese-french-fries",
+  "ar": "فرنش فرايز بالجنبة",
+  "en": "Cheese French Fries",
+  "price": 150,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc67c23f9b5.webp"
+ },
+ {
+  "id": 13592,
+  "cat": 31,
+  "slug": "chicken-loaded-fries",
+  "ar": "اتشكين لودد فرايز",
+  "en": "Chicken Loaded Fries",
+  "price": 190,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc666adcb40.webp"
+ },
+ {
+  "id": 13602,
+  "cat": 31,
+  "slug": "french-fries-12",
+  "ar": "بطاطس مقليه",
+  "en": "French Fries",
+  "price": 100,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc6daa26fbb.webp",
+  "vars": [
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "m",
+      "p": "0"
+     },
+     {
+      "l": "L",
+      "p": "20"
+     },
+     {
+      "l": "XL",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13600,
+  "cat": 31,
+  "slug": "kfc-rice",
+  "ar": "ارز كنتاكي",
+  "en": "KFC  rice",
+  "price": 85,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc6ba7c15c1.webp"
+ },
+ {
+  "id": 13601,
+  "cat": 31,
+  "slug": "rizo-rice-2",
+  "ar": "ريزو",
+  "en": "Rizo Rice",
+  "price": 190,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc6cee4c0b7.webp",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Orginal",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13593,
+  "cat": 31,
+  "slug": "spicy-cheese-french-fries",
+  "ar": "فرنش فرايز بالجنبة سباسي",
+  "en": "Spicy Cheese French Fries",
+  "price": 120,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc67403c8bc.webp"
+ },
+ {
+  "id": 13599,
+  "cat": 31,
+  "slug": "tom-taki-rizo",
+  "ar": "توم تاكي ريزو",
+  "en": "Tom Taki Rizo",
+  "price": 190,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc6b05c526c.webp"
+ },
+ {
+  "id": 13598,
+  "cat": 32,
+  "slug": "coleslaw-3",
+  "ar": "كلولوسلو",
+  "en": "Coleslaw",
+  "price": 70,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc69c077825.png",
+  "vars": [
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Small",
+      "p": "0"
+     },
+     {
+      "l": "Large",
+      "p": "90"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13573,
+  "cat": 105,
+  "slug": "dew-mighty-kentuck",
+  "ar": "ديو مايتي كنتوك",
+  "en": "Dew Mighty Kentuck",
+  "price": 260,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb10bc316aa.webp",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Sweet Chili Mighty Kentuck",
+      "p": "0"
+     },
+     {
+      "l": "Mighty Kentuck Ranch",
+      "p": "0"
+     },
+     {
+      "l": "Mighty Kintok Dynamite",
+      "p": "0"
+     },
+     {
+      "l": "Original Mighty Kentuck",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Extra Meat",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Sweet Chili Mighty Kentuck",
+      "p": "0"
+     },
+     {
+      "l": "Mighty Kentuck Ranch",
+      "p": "0"
+     },
+     {
+      "l": "Mighty Kintok Dynamite",
+      "p": "0"
+     },
+     {
+      "l": "Original Mighty Kentuck",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Extra Meat",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14175,
+  "cat": 105,
+  "slug": "mazinger-dynamite",
+  "ar": "دينامت مازنجر",
+  "en": "Mazinger Dynamite",
+  "price": 135,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-11-20-6aff76cc75d27.png",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14177,
+  "cat": 105,
+  "slug": "mazinger-ranch",
+  "ar": "رانش مازنجر",
+  "en": "Mazinger Ranch",
+  "price": 135,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-11-20-6aff7931428d1.png",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13579,
+  "cat": 105,
+  "slug": "mega-classic",
+  "ar": "ميجا كلاسيك",
+  "en": "Mega Classic",
+  "price": 320,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb213bd0c6e.webp",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13584,
+  "cat": 105,
+  "slug": "mega-mataf",
+  "ar": "ميجا مطافي",
+  "en": "Mega Mataf",
+  "price": 320,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abc16607d37d.png",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13575,
+  "cat": 105,
+  "slug": "mighty-kentuck-box",
+  "ar": "مايتي كنتوك بوكس",
+  "en": "Mighty Kentuck Box",
+  "price": 330,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb14b7a661f.webp",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Sweet Chili Mighty Kentuck",
+      "p": "0"
+     },
+     {
+      "l": "Mighty Kentuck Ranch",
+      "p": "0"
+     },
+     {
+      "l": "Mighty Kintok Dynamite",
+      "p": "0"
+     },
+     {
+      "l": "Original Mighty Kentuck",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Extra Meat",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13570,
+  "cat": 105,
+  "slug": "mighty-kentuck-ranch",
+  "ar": "رانش مايتي كنتوك",
+  "en": "Mighty Kentuck Ranch",
+  "price": 150,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb0c7e15280.webp",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13571,
+  "cat": 105,
+  "slug": "mighty-kintok-dynamite",
+  "ar": "ديناميت مايتي كنتوك",
+  "en": "Mighty Kintok Dynamite",
+  "price": 150,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb0d50a8c4f.webp",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13586,
+  "cat": 105,
+  "slug": "mighty-zinger-meal",
+  "ar": "مايتي زنجر وجبة",
+  "en": "Mighty Zinger Meal",
+  "price": 350,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc5b1496e31.webp",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Medium",
+      "p": "0"
+     },
+     {
+      "l": "Large",
+      "p": "60"
+     }
+    ]
+   },
+   {
+    "n": "side",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Small coleslaw",
+      "p": "0"
+     },
+     {
+      "l": "Medium fries",
+      "p": "00"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Add",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Two original strips",
+      "p": "160"
+     },
+     {
+      "l": "Two strips spicy",
+      "p": "160"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Orningal",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14176,
+  "cat": 105,
+  "slug": "original-mazinger",
+  "ar": "اوريجينال مازنجر",
+  "en": "Original Mazinger",
+  "price": 135,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-11-20-6aff77d9e365f.png",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13572,
+  "cat": 105,
+  "slug": "original-mighty-kentuck",
+  "ar": "اوريجينال مايتي كنتوك",
+  "en": "Original Mighty Kentuck",
+  "price": 150,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb0e244801b.png",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13582,
+  "cat": 105,
+  "slug": "supreme-share-box",
+  "ar": "سوبريم شير بوكس",
+  "en": "Supreme Share Box",
+  "price": 800,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb27b723438.webp",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Zinger Supreme Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy Zinger Supreme",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Extra Meat",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Zinger Supreme Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy Zinger Supreme",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Extra Meat",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Spicy Zinger Supreme",
+      "p": "0"
+     },
+     {
+      "l": "Zinger Supreme Original",
+      "p": "0"
+     },
+     {
+      "l": "Original Twister Sandwich",
+      "p": "0"
+     },
+     {
+      "l": "Spicy Twister Sandwich",
+      "p": "0"
+     },
+     {
+      "l": "Fillet Sandwich",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Extra Meat",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Spicy Zinger Supreme",
+      "p": "0"
+     },
+     {
+      "l": "Zinger Supreme Original",
+      "p": "0"
+     },
+     {
+      "l": "Original Twister Sandwich",
+      "p": "0"
+     },
+     {
+      "l": "Spicy Twister Sandwich",
+      "p": "0"
+     },
+     {
+      "l": "Fillet Sandwich",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Extra Meat",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi liter",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda liter",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up liter",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi liter",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14178,
+  "cat": 105,
+  "slug": "sweet-chili-mazinger",
+  "ar": "سويت تشيلي مازنجر",
+  "en": "Sweet Chili Mazinger",
+  "price": 135,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-11-20-6aff7a5cd69ab.png",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13569,
+  "cat": 105,
+  "slug": "sweet-chili-mighty-kentuck",
+  "ar": "سويت تشيلي مايتي كنتوك",
+  "en": "Sweet Chili Mighty Kentuck",
+  "price": 150,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb0bbbd0ad8.webp",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13585,
+  "cat": 105,
+  "slug": "twister-meal",
+  "ar": "تويستر وجبة",
+  "en": "Twister Meal",
+  "price": 250,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abc1909e9ee0.webp",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Medium",
+      "p": "0"
+     },
+     {
+      "l": "Large",
+      "p": "60"
+     }
+    ]
+   },
+   {
+    "n": "side",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Small coleslaw",
+      "p": "0"
+     },
+     {
+      "l": "Medium fries",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Add",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Two original strips",
+      "p": "160"
+     },
+     {
+      "l": "Two strips spicy",
+      "p": "160"
+     },
+     {
+      "l": "Without add",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13578,
+  "cat": 105,
+  "slug": "twister-sandwich",
+  "ar": "سندوتش تويستر",
+  "en": "Twister Sandwich",
+  "price": 180,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb1d3ae3d0b.webp",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Orningal",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13577,
+  "cat": 105,
+  "slug": "zinger-chicken-combo",
+  "ar": "زنجر دجاج كومبو",
+  "en": "Zinger Chicken Combo",
+  "price": 270,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb1a60ed60e.webp",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Medium",
+      "p": "0"
+     },
+     {
+      "l": "Large",
+      "p": "80"
+     }
+    ]
+   },
+   {
+    "n": "side",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Small coleslaw",
+      "p": "0"
+     },
+     {
+      "l": "Medium fries",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Add",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Two original strips",
+      "p": "160"
+     },
+     {
+      "l": "Two strips spicy",
+      "p": "160"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13581,
+  "cat": 105,
+  "slug": "zinger-sandwich-3",
+  "ar": "سندوتش زنجر",
+  "en": "Zinger Sandwich",
+  "price": 180,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb23924ec5b.webp",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13583,
+  "cat": 105,
+  "slug": "zinger-supreme-combo",
+  "ar": "زنجر سوبريم كومبو",
+  "en": "Zinger Chicken Combo",
+  "price": 290,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abc119f97635.webp",
+  "vars": [
+   {
+    "n": "Extra",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Without add",
+      "p": "0"
+     },
+     {
+      "l": "American cheese",
+      "p": "50"
+     },
+     {
+      "l": "Smoked turkey",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Medium",
+      "p": "0"
+     },
+     {
+      "l": "Large",
+      "p": "80"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Zinger Supreme Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy Zinger Supreme",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13589,
+  "cat": 119,
+  "slug": "12-classic-pieces",
+  "ar": "12 قطع فراخ كلاسيك",
+  "en": "12 Classic Pieces",
+  "price": 900,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc6364b3263.png",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13567,
+  "cat": 119,
+  "slug": "15-strips-packet",
+  "ar": "15 قطعة ستربيس باكت",
+  "en": "15 Strips Packet",
+  "price": 1050,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb071479a62.webp",
+  "vars": [
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi liter",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda liter",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up liter",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi liter",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13590,
+  "cat": 119,
+  "slug": "15classic-pieces",
+  "ar": "15 قطع فراخ كلاسيك",
+  "en": "15 Classic Pieces",
+  "price": 1050,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc63b826833.png",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13588,
+  "cat": 119,
+  "slug": "9-classic-pieces",
+  "ar": "9 قطع فراخ كلاسيك",
+  "en": "9 Classic Pieces",
+  "price": 750,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc628177ca3.webp",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Add",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Two original strips",
+      "p": "160"
+     },
+     {
+      "l": "Two strips spicy",
+      "p": "160"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13591,
+  "cat": 119,
+  "slug": "9-piece-festive-pack",
+  "ar": "9 قطع فيستيف باكت",
+  "en": "9-piece festive pack",
+  "price": 995,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc6560a7568.webp",
+  "vars": [
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi liter",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda liter",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up liter",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi liter",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14179,
+  "cat": 119,
+  "slug": "crunch-meal",
+  "ar": "كرانش ميل",
+  "en": "Crunch Meal",
+  "price": 180,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-11-20-6aff7d991f417.webp",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Add",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Large rice",
+      "p": "0"
+     },
+     {
+      "l": "Spicy Rizoo",
+      "p": "70"
+     },
+     {
+      "l": "Barbecue Rizo",
+      "p": "70"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13560,
+  "cat": 119,
+  "slug": "dinner-box",
+  "ar": "دينر بوكس",
+  "en": "Dinner Box",
+  "price": 300,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abaf2f4adda3.webp",
+  "vars": [
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Medium",
+      "p": "0"
+     },
+     {
+      "l": "Large",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Add",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "No additives",
+      "p": "0"
+     },
+     {
+      "l": "Large rice",
+      "p": "60"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13562,
+  "cat": 119,
+  "slug": "dinner-plus",
+  "ar": "دينر بلس",
+  "en": "Dinner Plus",
+  "price": 450,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abafa261a057.webp",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type Rizo",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Barbecue Rizo",
+      "p": "0"
+     },
+     {
+      "l": "Spicy Rizo",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13563,
+  "cat": 119,
+  "slug": "mighty-zinger-box-2",
+  "ar": "كنتوك بوكس",
+  "en": "Kentuck Box",
+  "price": 300,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abafc2b022ec.webp",
+  "vars": [
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Kentucky Sandwich",
+      "p": "0"
+     },
+     {
+      "l": "Kentucky Spicy Sandwich",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Add",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Two original strips",
+      "p": "160"
+     },
+     {
+      "l": "Two strips spicy",
+      "p": "160"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13565,
+  "cat": 119,
+  "slug": "mighty-box",
+  "ar": "مايتي  بوكس",
+  "en": "Mighty Zinger Box",
+  "price": 430,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb0212afba5.webp",
+  "vars": [
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Mighty Fillet Sandwich",
+      "p": "0"
+     },
+     {
+      "l": "Mighty Spicy Sandwich",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type Rizo",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Barbecue Rizo",
+      "p": "0"
+     },
+     {
+      "l": "Spicy Rizo",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Add",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Two original strips",
+      "p": "160"
+     },
+     {
+      "l": "Two strips spicy",
+      "p": "160"
+     },
+     {
+      "l": "Without add",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13561,
+  "cat": 119,
+  "slug": "mighty-zinger-box",
+  "ar": "مايتي زنجر بوكس",
+  "en": "Mighty Zinger Box",
+  "price": 450,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abaf78c08bd3.webp",
+  "vars": [
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Mighty Fillet Sandwich",
+      "p": "0"
+     },
+     {
+      "l": "Mighty Spicy Sandwich",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "side",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Small coleslaw",
+      "p": "0"
+     },
+     {
+      "l": "Medium fries",
+      "p": "10"
+     }
+    ]
+   },
+   {
+    "n": "Add",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Two original strips",
+      "p": "160"
+     },
+     {
+      "l": "Two strips spicy",
+      "p": "160"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13568,
+  "cat": 119,
+  "slug": "remix-match",
+  "ar": "ريميكس & ماتش",
+  "en": "Remix & Match",
+  "price": 420,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb09a821da9.webp",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Zinger Spicy Sandwich",
+      "p": "0"
+     },
+     {
+      "l": "Zinger Swirler",
+      "p": "0"
+     },
+     {
+      "l": "Boxmaster Sandwich",
+      "p": "0"
+     },
+     {
+      "l": "Boxmaster Spicy Sandwich",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13556,
+  "cat": 119,
+  "slug": "snack-box",
+  "ar": "سناك بوكس",
+  "en": "Snack Box",
+  "price": 250,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-28-6abac20cdece8.webp",
+  "vars": [
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Regular",
+      "p": "0"
+     },
+     {
+      "l": "Medium",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Add",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "No additives",
+      "p": "0"
+     },
+     {
+      "l": "Large rice",
+      "p": "60"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13557,
+  "cat": 119,
+  "slug": "snack-plus",
+  "ar": "سناك بلس",
+  "en": "Snack Plus",
+  "price": 330,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abadf7c82eef.webp",
+  "vars": [
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Medium",
+      "p": "0"
+     },
+     {
+      "l": "Large",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Add",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "No additives",
+      "p": "0"
+     },
+     {
+      "l": "Large rice",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type Rizo",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Barbecue Rizo",
+      "p": "0"
+     },
+     {
+      "l": "Spicy Rizo",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13559,
+  "cat": 119,
+  "slug": "super-strips",
+  "ar": "سوبر ستربيس",
+  "en": "Super Strips",
+  "price": 260,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abaf1b61683a.png",
+  "vars": [
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Regular",
+      "p": "0"
+     },
+     {
+      "l": "Medium",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13555,
+  "cat": 119,
+  "slug": "super-diner-strips",
+  "ar": "سوبر دينر ستربيس",
+  "en": "Super Diner Strips",
+  "price": 470,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-28-6abab9f1452e5.webp",
+  "vars": [
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Regular",
+      "p": "0"
+     },
+     {
+      "l": "Medium",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13558,
+  "cat": 119,
+  "slug": "super-dinner-box",
+  "ar": "سوبر دينر بوكس",
+  "en": "Super Dinner Box",
+  "price": 380,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abaf0cfb8baa.webp",
+  "vars": [
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Medium",
+      "p": "0"
+     },
+     {
+      "l": "Large",
+      "p": "50"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Original",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Add",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "No additives",
+      "p": "0"
+     },
+     {
+      "l": "Large rice",
+      "p": "60"
+     },
+     {
+      "l": "Two Original Strips",
+      "p": "160"
+     },
+     {
+      "l": "Two Spicy Chicken Strips",
+      "p": "160"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "70"
+     },
+     {
+      "l": "Mirinda",
+      "p": "70"
+     },
+     {
+      "l": "Seven Up",
+      "p": "70"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "70"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14180,
+  "cat": 119,
+  "slug": "tom-taki-twister-combo",
+  "ar": "توم تاكي تويستر كومبو",
+  "en": "Tom Taki Twister Combo",
+  "price": 250,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-11-20-6aff80005112f.webp",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Orningal",
+      "p": "0"
+     },
+     {
+      "l": "Spicy",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Drink",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     },
+     {
+      "l": "Seven Up",
+      "p": "0"
+     },
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13566,
+  "cat": 119,
+  "slug": "zinger-meal",
+  "ar": "زنجر ميل",
+  "en": "Zinger Meal",
+  "price": 880,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abb0470130bb.webp"
+ },
+ {
+  "id": 13564,
+  "cat": 119,
+  "slug": "mighty-zinger-box-3",
+  "ar": "زنجر سلو",
+  "en": "Zinger Slaw",
+  "price": 370,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-29-6abafffe6af42.webp",
+  "vars": [
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Mighty Fillet Sandwich",
+      "p": "0"
+     },
+     {
+      "l": "Zinger Spicy Sandwich",
+      "p": "0"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Mighty Fillet Sandwich",
+      "p": "0"
+     },
+     {
+      "l": "Zinger Spicy Sandwich",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13596,
+  "cat": 129,
+  "slug": "bbq-sauce-5",
+  "ar": "صوص باربيكو",
+  "en": "BBQ sauce",
+  "price": 55,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc6945eb984.png"
+ },
+ {
+  "id": 13603,
+  "cat": 208,
+  "slug": "pepsi-3",
+  "ar": "بيبسي",
+  "en": "Pepsi",
+  "price": 55,
+  "img": "https://dashboard.twista.eg/storage/app/public/product/2026-09-30-6abc6e6b837f5.png",
+  "vars": [
+   {
+    "n": "Size",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "330m",
+      "p": "0"
+     },
+     {
+      "l": "1 liter",
+      "p": "30"
+     }
+    ]
+   },
+   {
+    "n": "Type",
+    "req": true,
+    "multi": false,
+    "opts": [
+     {
+      "l": "Diet Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "7Up",
+      "p": "0"
+     },
+     {
+      "l": "Pepsi",
+      "p": "0"
+     },
+     {
+      "l": "Mirinda",
+      "p": "0"
+     }
+    ]
+   }
+  ]
+ }
+]
